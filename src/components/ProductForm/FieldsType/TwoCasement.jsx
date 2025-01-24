@@ -8,6 +8,7 @@ const TwoCasement = ({ formData, handleInputChange, typeSpecification }) => {
     maxWidth,
     minWidthCasement,
     maxWidthCasement,
+    casementName,
   } = typeSpecification;
 
   return (
@@ -41,7 +42,9 @@ const TwoCasement = ({ formData, handleInputChange, typeSpecification }) => {
       </div>
 
       <div className={classes.field}>
-        <label>Medida de hoja [metros]: </label>
+        <label>
+          {casementName ? casementName : "Medida de hoja [metros]"}:{" "}
+        </label>
         <input
           type="number"
           min={minWidthCasement}
