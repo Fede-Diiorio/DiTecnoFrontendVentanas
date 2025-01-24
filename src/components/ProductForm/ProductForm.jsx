@@ -54,6 +54,10 @@ const ProductForm = () => {
     return <Selector title={"Cargando..."}></Selector>;
   }
 
+  if (!typeSpecification.id) {
+    navigate("/error", { replace: true });
+  }
+
   return (
     <Selector
       title={"Cargar producto"}
