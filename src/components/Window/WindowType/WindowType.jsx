@@ -1,66 +1,32 @@
 import Selector from "../../Selector/Selector";
 import { getWindowsTypes } from "../../../utils/getWindows";
-import { useEffect, useState } from "react";
-import { useParams, Link, useNavigate } from "react-router-dom";
-import classes from "./WindowType.module.scss";
+import { useParams } from "react-router-dom";
 import { useTitle } from "../../../utils/useTitle";
+import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
+import { useFetchData } from "../../../utils/useFetchData";
 
 const WindowType = () => {
   const { opening, style } = useParams();
-  const [colors, setColors] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const navigate = useNavigate(); // Hook para redirigir
+
+  const { data: types, loading } = useFetchData(getWindowsTypes, [
+    opening,
+    style,
+  ]);
 
   useTitle(opening, `DiTecno | Ventana ${style}`);
-
-  useEffect(() => {
-    setLoading(true);
-
-    getWindowsTypes(opening, style)
-      .then((data) => {
-        if (data.status == 404) {
-          navigate("/error", { replace: true });
-        } else {
-          setColors(data);
-        }
-      })
-      .catch(() => {
-        // En caso de error en la solicitud, también redirige a /error
-        navigate("/error", { replace: true });
-      })
-      .finally(() => setLoading(false));
-  }, []);
 
   if (loading) {
     return <Selector title={"Cargando..."}></Selector>;
   }
 
   return (
-    <>
-      <Selector
-        title={"Estilo de ventana"}
-        description={
-          "Seleccioná una de las posibles variantes disponibles en nuestro catálogo."
-        }
-      >
-        <ul className={classes.ul}>
-          {colors.map((product) => (
-            <li key={product.id}>
-              <Link to={product.slug} className={classes.link}>
-                <img
-                  src={product.image}
-                  alt={`Imagen de ventana con ${product.name}`}
-                />
-                <p className={classes.paragraph}>
-                  <strong>Descripción: </strong>
-                  {product.name}
-                </p>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </Selector>
-    </>
+    <DisplayWithImage
+      title={"Estilo de ventana"}
+      description={
+        "Seleccioná una de las posibles variantes disponibles en nuestro catálogo."
+      }
+      data={types}
+    />
   );
 };
 

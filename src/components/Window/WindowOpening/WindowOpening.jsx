@@ -1,34 +1,13 @@
 import Selector from "../../Selector/Selector";
 import { getWindows } from "../../../utils/getWindows";
-import { useEffect, useState } from "react";
 import Button from "../../Button/Button";
 import { useTitle } from "../../../utils/useTitle";
-import { useNavigate } from "react-router-dom";
+import { useFetchData } from "../../../utils/useFetchData";
 
 const WindowOpening = () => {
-  const [openings, setOpenings] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const navigate = useNavigate();
+  const { data: openings, loading } = useFetchData(getWindows, []);
 
   useTitle(openings, `DiTecno | Ventanas`, openings);
-
-  useEffect(() => {
-    setLoading(true);
-
-    getWindows()
-      .then((data) => {
-        if (data.status === 404) {
-          navigate("/error", { replace: true });
-        } else {
-          setOpenings(data);
-        }
-      })
-      .catch(() => {
-        // En caso de error en la solicitud, también redirige a /error
-        navigate("/error", { replace: true });
-      })
-      .finally(() => setLoading(false));
-  }, []);
 
   if (loading) {
     return <Selector title={"Cargando..."}></Selector>;
