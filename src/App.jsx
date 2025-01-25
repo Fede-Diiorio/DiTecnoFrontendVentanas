@@ -4,7 +4,6 @@ import { CartProvider } from "./context/CartContext";
 import { LocalStorageProvider } from "./context/LocalStorageContext";
 import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
-import IndexBody from "./components/IndexBody/IndexBody";
 import Product from "./components/Product/Product";
 import ScrollToTop from "./utils/ScrollToTop";
 import Door from "./components/Door/Door";
