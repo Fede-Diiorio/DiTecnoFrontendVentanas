@@ -3,7 +3,7 @@ import { getDoorsType } from "../../../utils/getDoors";
 import { useParams } from "react-router-dom";
 import { useTitle } from "../../../utils/useTitle";
 import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
-import { useFetchData } from "../../../utils/fetchData";
+import { useFetchData } from "../../../utils/useFetchData";
 
 const DoorType = () => {
   const { opening, style } = useParams();

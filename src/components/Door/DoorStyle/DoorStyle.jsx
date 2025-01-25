@@ -1,36 +1,16 @@
 import Selector from "../../Selector/Selector";
 import { getDoorsStyle } from "../../../utils/getDoors";
-import { useEffect, useState } from "react";
 import Button from "../../Button/Button";
-import { useParams, useNavigate } from "react-router-dom"; // Importa useNavigate
+import { useParams } from "react-router-dom"; // Importa useNavigate
 import { useTitle } from "../../../utils/useTitle";
+import { useFetchData } from "../../../utils/useFetchData";
 
 const DoorStyle = () => {
   const { opening } = useParams();
-  const navigate = useNavigate(); // Hook para redirigir
-  const [styles, setStyles] = useState([]);
-  const [loading, setLoading] = useState(true);
 
   useTitle(opening, `DiTecno | Puertas apertura ${opening}`);
 
-  useEffect(() => {
-    setLoading(true);
-
-    getDoorsStyle(opening)
-      .then((data) => {
-        if (data.status === 404) {
-          // Si no se obtienen estilos válidos, redirige a /error
-          navigate("/error", { replace: true });
-        } else {
-          setStyles(data);
-        }
-      })
-      .catch(() => {
-        // En caso de error en la solicitud, también redirige a /error
-        navigate("/error", { replace: true });
-      })
-      .finally(() => setLoading(false));
-  }, [opening, navigate]);
+  const { data: styles, loading } = useFetchData(getDoorsStyle, [opening]);
 
   if (loading) {
     return <Selector title={"Cargando..."}></Selector>;

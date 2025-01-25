@@ -1,23 +1,10 @@
 import Selector from "../../Selector/Selector";
 import { getDoors } from "../../../utils/getDoors";
-import { useEffect, useState } from "react";
 import Button from "../../Button/Button";
+import { useFetchData } from "../../../utils/useFetchData";
 
 const DoorOpening = () => {
-  const [openings, setOpenings] = useState([]);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    setLoading(true);
-
-    getDoors()
-      .then((data) => {
-        setOpenings(data);
-      })
-      .finally(() => {
-        setLoading(false);
-      });
-  }, []);
+  const { data: openings, loading } = useFetchData(getDoors, []);
 
   if (loading) {
     return <Selector title={"Cargando..."}></Selector>;
