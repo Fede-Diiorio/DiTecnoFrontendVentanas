@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { getColors } from "../../utils/getColors";
 import { getWindowSpecification } from "../../utils/getWindows";
 import { getDoorModel } from "../../utils/getDoors";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 import Selector from "../Selector/Selector";
 import { useCart } from "../../context/CartContext";
 import {
@@ -17,6 +17,7 @@ import CasementComponent from "./FieldsType/CasementComponent";
 import { useTitle } from "../../utils/useTitle";
 
 const ProductForm = () => {
+  const navigate = useNavigate();
   const { opening, style, type, design } = useParams();
   const [colors, setColors] = useState([]);
   const [typeSpecification, setTypeSpecification] = useState({});
@@ -31,12 +32,36 @@ const ProductForm = () => {
   if (!design) {
     useTitle(opening, `DiTecno | Ventanas - Formulario`);
     useEffect(() => {
-      getWindowSpecification(opening, style, type).then(setTypeSpecification);
+      getWindowSpecification(opening, style, type)
+        .then((specification) => {
+          if (!specification.id) {
+            // Redirigir si el objeto no tiene un ID válido
+            navigate("/error", { replace: true });
+          } else {
+            setTypeSpecification(specification);
+          }
+        })
+        .catch(() => {
+          // Manejar errores inesperados y redirigir
+          navigate("/error", { replace: true });
+        });
     }, [opening, style, type]);
   } else {
     useTitle(opening, `DiTecno | Puertas - Formulario`);
     useEffect(() => {
-      getDoorModel(opening, style, type, design).then(setTypeSpecification);
+      getDoorModel(opening, style, type, design)
+        .then((specification) => {
+          if (!specification.id) {
+            // Redirigir si el objeto no tiene un ID válido
+            navigate("/error", { replace: true });
+          } else {
+            setTypeSpecification(specification);
+          }
+        })
+        .catch(() => {
+          // Manejar errores inesperados y redirigir
+          navigate("/error", { replace: true });
+        });
     }, [opening, style, type, design]);
   }
 
