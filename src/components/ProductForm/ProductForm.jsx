@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { getColors } from "../../utils/getColors";
 import { getWindowSpecification } from "../../utils/getWindows";
 import { getDoorModel } from "../../utils/getDoors";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams } from "react-router-dom";
 import Selector from "../Selector/Selector";
 import { useCart } from "../../context/CartContext";
 import {
@@ -26,7 +26,6 @@ const ProductForm = () => {
   const [loading, setLoading] = useState(true);
 
   const { addItem } = useCart();
-  const navigate = useNavigate();
 
   // Obtener especificaciones del product
   if (!design) {
@@ -52,10 +51,6 @@ const ProductForm = () => {
 
   if (loading) {
     return <Selector title={"Cargando..."}></Selector>;
-  }
-
-  if (!typeSpecification.id) {
-    navigate("/error", { replace: true });
   }
 
   return (
