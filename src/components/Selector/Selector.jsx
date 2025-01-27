@@ -1,6 +1,6 @@
 import classes from "./Selector.module.scss";
 import { useNavigate } from "react-router-dom";
-import BackButton from "../BackButton/BackButton";
+import { TiArrowBack } from "react-icons/ti";
 
 const Selector = ({ title, description, children }) => {
   const navigate = useNavigate();
@@ -14,7 +14,10 @@ const Selector = ({ title, description, children }) => {
             <p className={classes.p}>{description}</p>
             <div className={classes.children}>{children}</div>
           </div>
-          <BackButton onClick={() => navigate(-1)} />
+          <button onClick={() => navigate(-1)} className={classes.backButton}>
+            <TiArrowBack className={classes.backArrow} />
+            <p>Volver</p>
+          </button>
         </div>
       </div>
     </section>

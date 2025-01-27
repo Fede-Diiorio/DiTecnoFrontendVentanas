@@ -11,7 +11,6 @@ import Window from "./components/Window/Window";
 import CartView from "./components/CartView/CartView";
 import Checkout from "./components/Checkout/Checkout";
 import AboutUs from "./components/AboutUs/AboutUs";
-import Galery from "./components/Galery/Galery";
 import ProductForm from "./components/ProductForm/ProductForm";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -37,7 +36,6 @@ function App() {
               <Route path="/cart" element={<CartView />} />
               <Route path="/checkout" element={<Checkout />} />
               <Route path="/nosotros" element={<AboutUs />} />
-              <Route path="/galeria" element={<Galery />} />
               <Route path="/form" element={<ProductForm />} />
               <Route path="/reportar" element={<ErrorForm />} />
               <Route path="/error" element={<ErrorView />} />
