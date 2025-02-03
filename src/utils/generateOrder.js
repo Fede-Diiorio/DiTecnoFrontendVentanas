@@ -23,10 +23,10 @@ export const useGenerateOrder = () => {
       });
 
       if (response.ok) {
-        clearCart();
-        clearCartFromLocalStorage();
+        // clearCart();
+        // clearCartFromLocalStorage();
         successNotify();
-        navigate("/");
+        // navigate("/");
       } else {
         navigate("/cart");
         console.error("Error al enviar la orden");

@@ -26,11 +26,11 @@ const CartItem = ({
     if (product === "ventana") {
       getWindowSpecification(opening, style, type).then((data) => {
         setTypeSpecification(data);
-        console.log(data);
       });
     } else if (product === "puerta") {
       getDoorModel(opening, style, type, design).then((data) => {
         setTypeSpecification(data);
+        console.log(data);
       });
     }
   }, [product, opening, style, type, design]);
@@ -55,6 +55,7 @@ const CartItem = ({
         colorsPayload={colorsPayload}
         quantity={quantity}
         id={id}
+        casementName={typeSpecification?.casementName}
       />
     );
   }
