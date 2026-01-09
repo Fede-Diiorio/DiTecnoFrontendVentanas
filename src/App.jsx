@@ -10,13 +10,13 @@ import Door from "./components/Door/Door";
 import Window from "./components/Window/Window";
 import CartView from "./components/CartView/CartView";
 import Checkout from "./components/Checkout/Checkout";
-import AboutUs from "./components/AboutUs/AboutUs";
 import ProductForm from "./components/ProductForm/ProductForm";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import ErrorView from "./components/ErrorView/ErrorView";
 import ErrorForm from "./components/ErrorForm/ErrorForm";
 import Hero from "./components/Hero/Hero";
+import { AboutUs } from "@/components";
 
 function App() {
   console.log("Proyecto cargado");
