@@ -1,8 +1,9 @@
 import { useEffect, useState } from "react";
 import { getDoorModel, getWindowSpecification } from "@/utils";
 import { DoorItem, WindowItem } from "./components";
+import classes from "./Cartitem.module.scss";
 
-const CartItem = ({
+export const CartItem = ({
   product,
   type,
   quantity,
@@ -80,5 +81,3 @@ const CartItem = ({
 
   return null; // Si no es ni "puerta" ni "ventana", no renderiza nada
 };
-
-export default CartItem;

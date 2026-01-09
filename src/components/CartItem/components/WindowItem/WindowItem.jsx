@@ -1,6 +1,5 @@
-import classes from "./CartItem.module.scss";
-import { useCart } from "../../context/CartContext";
-import { useLocalStorage } from "../../context/LocalStorageContext";
+import classes from "../../CartItem.module.scss";
+import { useCart, useLocalStorage } from "@/context";
 import { toast } from "react-toastify";
 import { FaTrashCan } from "react-icons/fa6";
 
