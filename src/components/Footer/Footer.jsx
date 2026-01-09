@@ -3,7 +3,7 @@ import ditecnoLogo from "../../assets/ditecnoLogoCompleto.png";
 import { Link } from "react-router-dom";
 import { FaSquareFacebook, FaLocationDot, FaLinkedin } from "react-icons/fa6";
 
-const Footer = () => {
+export const Footer = () => {
   return (
     <footer id="footer">
       <div className={classes.background}>
@@ -81,5 +81,3 @@ const Footer = () => {
     </footer>
   );
 };
-
-export default Footer;

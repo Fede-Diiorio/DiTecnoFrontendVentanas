@@ -16,7 +16,7 @@ import GlassOptions from "./GlassOptions/GlassOptions";
 import CasementComponent from "./FieldsType/CasementComponent";
 import { useTitle } from "../../utils/useTitle";
 
-const ProductForm = () => {
+export const ProductForm = () => {
   const navigate = useNavigate();
   const { opening, style, type, design } = useParams();
   const [colors, setColors] = useState([]);
@@ -128,5 +128,3 @@ const ProductForm = () => {
     </Selector>
   );
 };
-
-export default ProductForm;

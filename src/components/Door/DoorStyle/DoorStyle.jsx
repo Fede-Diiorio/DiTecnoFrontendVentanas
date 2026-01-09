@@ -5,7 +5,7 @@ import { useParams } from "react-router-dom"; // Importa useNavigate
 import { useTitle } from "../../../utils/useTitle";
 import { useFetchData } from "../../../utils/useFetchData";
 
-const DoorStyle = () => {
+export const DoorStyle = () => {
   const { opening } = useParams();
 
   useTitle(opening, `DiTecno | Puertas apertura ${opening}`);
@@ -35,5 +35,3 @@ const DoorStyle = () => {
     </>
   );
 };
-
-export default DoorStyle;

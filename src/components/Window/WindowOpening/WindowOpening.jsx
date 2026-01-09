@@ -4,7 +4,7 @@ import Button from "../../Button/Button";
 import { useTitle } from "../../../utils/useTitle";
 import { useFetchData } from "../../../utils/useFetchData";
 
-const WindowOpening = () => {
+export const WindowOpening = () => {
   const { data: openings, loading } = useFetchData(getWindows, []);
 
   useTitle(openings, `DiTecno | Ventanas`, openings);
@@ -30,5 +30,3 @@ const WindowOpening = () => {
     </>
   );
 };
-
-export default WindowOpening;

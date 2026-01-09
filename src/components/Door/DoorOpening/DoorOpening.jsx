@@ -3,7 +3,7 @@ import { getDoors } from "../../../utils/getDoors";
 import Button from "../../Button/Button";
 import { useFetchData } from "../../../utils/useFetchData";
 
-const DoorOpening = () => {
+export const DoorOpening = () => {
   const { data: openings, loading } = useFetchData(getDoors, []);
 
   if (loading) {
@@ -29,5 +29,3 @@ const DoorOpening = () => {
     </>
   );
 };
-
-export default DoorOpening;

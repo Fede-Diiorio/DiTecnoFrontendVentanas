@@ -4,7 +4,7 @@ import TwoCasement from "./TwoCasement";
 import ThreeCasement from "./ThreeCasement";
 import FourCasement from "./FourCasement";
 
-const CasementComponent = ({
+export const CasementComponent = ({
   casementQuantity,
   formData,
   handleInputChange,
@@ -47,5 +47,3 @@ const CasementComponent = ({
       return null;
   }
 };
-
-export default CasementComponent;

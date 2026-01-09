@@ -7,7 +7,7 @@ import ProductForm from "../ProductForm/ProductForm";
 import { useTitle } from "../../utils/useTitle";
 import { useLocation } from "react-router-dom";
 
-const Door = () => {
+export const Door = () => {
   const location = useLocation();
   const condition = location.pathname.includes("/puerta");
   useTitle(condition, "DiTecno | Puertas");
@@ -29,5 +29,3 @@ const Door = () => {
     </section>
   );
 };
-
-export default Door;

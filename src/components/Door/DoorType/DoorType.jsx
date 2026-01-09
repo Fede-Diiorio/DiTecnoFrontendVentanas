@@ -5,7 +5,7 @@ import { useTitle } from "../../../utils/useTitle";
 import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
 import { useFetchData } from "../../../utils/useFetchData";
 
-const DoorType = () => {
+export const DoorType = () => {
   const { opening, style } = useParams();
 
   useTitle(style, `DiTecno | Tipos de puerta ${style}`);
@@ -26,5 +26,3 @@ const DoorType = () => {
     />
   );
 };
-
-export default DoorType;

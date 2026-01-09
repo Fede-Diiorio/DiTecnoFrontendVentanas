@@ -5,7 +5,7 @@ import ditecnoImage from "../../assets/ditecnoNombre.png";
 import { Link, useLocation } from "react-router-dom";
 import CartWidget from "../CartWidget/CartWidget";
 
-const Header = () => {
+export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation(); // Hook para detectar cambios en la ruta actual
 
@@ -61,5 +61,3 @@ const Header = () => {
     </header>
   );
 };
-
-export default Header;

@@ -3,7 +3,7 @@ import logo from "../../assets/ditecnoLogoCompleto.png";
 import Button from "../Button/Button";
 import { useTitle } from "../../utils/useTitle";
 
-const Hero = () => {
+export const Hero = () => {
   useTitle();
 
   return (
@@ -26,5 +26,3 @@ const Hero = () => {
     </section>
   );
 };
-
-export default Hero;

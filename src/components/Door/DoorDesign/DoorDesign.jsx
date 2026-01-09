@@ -5,7 +5,7 @@ import { useTitle } from "../../../utils/useTitle";
 import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
 import { useFetchData } from "../../../utils/useFetchData";
 
-const DoorDesign = () => {
+export const DoorDesign = () => {
   const { opening, style, type } = useParams();
 
   const { data: designs, loading } = useFetchData(getDoorsDesigns, [
@@ -30,5 +30,3 @@ const DoorDesign = () => {
     />
   );
 };
-
-export default DoorDesign;

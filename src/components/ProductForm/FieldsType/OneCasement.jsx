@@ -1,6 +1,10 @@
 import classes from "../ProductForm.module.scss";
 
-const OneCasement = ({ formData, handleInputChange, typeSpecification }) => {
+export const OneCasement = ({
+  formData,
+  handleInputChange,
+  typeSpecification,
+}) => {
   const { minHeight, maxHeight, minWidth, maxWidth } = typeSpecification;
 
   return (
@@ -47,5 +51,3 @@ const OneCasement = ({ formData, handleInputChange, typeSpecification }) => {
     </div>
   );
 };
-
-export default OneCasement;

@@ -2,7 +2,7 @@ import classes from "./Selector.module.scss";
 import { useNavigate } from "react-router-dom";
 import { TiArrowBack } from "react-icons/ti";
 
-const Selector = ({ title, description, children }) => {
+export const Selector = ({ title, description, children }) => {
   const navigate = useNavigate();
 
   return (
@@ -23,5 +23,3 @@ const Selector = ({ title, description, children }) => {
     </section>
   );
 };
-
-export default Selector;

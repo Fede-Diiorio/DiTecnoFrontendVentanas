@@ -5,7 +5,7 @@ import { useTitle } from "../../../utils/useTitle";
 import { useFetchData } from "../../../utils/useFetchData";
 import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
 
-const WindowStyle = () => {
+export const WindowStyle = () => {
   const { opening } = useParams();
 
   const { data: styles, loading } = useFetchData(getWindowsStyle, [opening]);
@@ -24,5 +24,3 @@ const WindowStyle = () => {
     />
   );
 };
-
-export default WindowStyle;
