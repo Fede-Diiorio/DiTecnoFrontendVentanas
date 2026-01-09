@@ -1,6 +1,5 @@
-import { getWindowSpecification } from "@/utils/getWindows";
-import { getDoorModel } from "@/utils/getDoors";
 import { useEffect, useState } from "react";
+import { getDoorModel, getWindowSpecification } from "@/utils";
 import { DoorItem, WindowItem } from "./components";
 
 const CartItem = ({
