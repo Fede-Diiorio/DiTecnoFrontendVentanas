@@ -14,3 +14,4 @@ export * from "./Product/Product";
 export * from "./ProductForm/ProductForm";
 export * from "./Selector/Selector";
 export * from "./Window/Window";
+export * from "./OptionSelectorProps/OptionSelectoProps";
