@@ -3,7 +3,7 @@ import classes from "./Header.module.scss";
 import { FaBars } from "react-icons/fa6";
 import ditecnoImage from "@/assets/ditecnoNombre.png";
 import { Link, useLocation } from "react-router-dom";
-import { CartWidget } from "@/components";
+import { CartWidget } from "./components";
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

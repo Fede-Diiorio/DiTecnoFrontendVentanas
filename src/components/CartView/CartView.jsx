@@ -1,6 +1,7 @@
 import { useCart, useLocalStorage } from "@/context";
 import { useTitle } from "@/utils";
-import { Button, Selector, CartItem } from "@/components";
+import { Button, Selector } from "@/components";
+import { CartItem } from "./components";
 import classes from "./CartView.module.scss";
 import { toast } from "react-toastify";
 
