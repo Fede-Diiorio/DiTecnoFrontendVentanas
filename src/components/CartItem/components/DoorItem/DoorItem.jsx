@@ -4,18 +4,17 @@ import { useLocalStorage } from "../../context/LocalStorageContext";
 import { toast } from "react-toastify";
 import { FaTrashCan } from "react-icons/fa6";
 
-const WindowItem = ({
+export const DoorItem = ({
   product,
   opening,
-  style,
   image,
   height,
   width,
   casementPayload,
   casement2Payload,
+  casement3Payload,
   colorsPayload,
   quantity,
-  glassType,
   id,
   casementName,
 }) => {
@@ -29,16 +28,20 @@ const WindowItem = ({
     removeItem(id);
   };
 
+  const fieldName = casementName
+    ? `${casementName}: `
+    : "Alto de hoja [metros]:";
+
   return (
     <div className={classes.container}>
       <h5 className={classes.title}>
-        {product} apertura {opening} {style}
+        {product} apertura {opening}
       </h5>
       <div className={classes.product}>
         <img
           className={classes.image}
           src={image}
-          alt={`Imagen de ${product} ${style}`}
+          alt={`Imagen de ${product}`}
         />
         <div className={classes.information}>
           <div className={classes.dimensions}>
@@ -51,12 +54,16 @@ const WindowItem = ({
               {width}
             </p>
             <p className={classes.data}>
-              <strong>Ancho de hoja [metros]: </strong>
+              <strong>Medida de hoja [metros]: </strong>
               {casementPayload}
             </p>
             <p className={classes.data}>
-              <strong>Alto de hoja [metros]: </strong>
+              <strong>{fieldName}</strong>
               {casement2Payload}
+            </p>
+            <p className={classes.data}>
+              <strong>Otra medida [metros]: </strong>
+              {casement3Payload}
             </p>
           </div>
 
@@ -69,10 +76,6 @@ const WindowItem = ({
               <strong>Cantidad: </strong>
               {quantity}
             </p>
-            <p className={classes.data}>
-              <strong>Vidrio DVH: </strong>
-              {glassType}
-            </p>
           </div>
         </div>
         <button onClick={deleteItem}>
@@ -82,5 +85,3 @@ const WindowItem = ({
     </div>
   );
 };
-
-export default WindowItem;

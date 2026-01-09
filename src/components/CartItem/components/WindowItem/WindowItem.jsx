@@ -4,19 +4,19 @@ import { useLocalStorage } from "../../context/LocalStorageContext";
 import { toast } from "react-toastify";
 import { FaTrashCan } from "react-icons/fa6";
 
-const DoorItem = ({
+export const WindowItem = ({
   product,
   opening,
+  style,
   image,
   height,
   width,
   casementPayload,
   casement2Payload,
-  casement3Payload,
   colorsPayload,
   quantity,
+  glassType,
   id,
-  casementName,
 }) => {
   const { removeItem } = useCart();
   const { removeProductFromLocalStorage } = useLocalStorage();
@@ -28,20 +28,16 @@ const DoorItem = ({
     removeItem(id);
   };
 
-  const fieldName = casementName
-    ? `${casementName}: `
-    : "Alto de hoja [metros]:";
-
   return (
     <div className={classes.container}>
       <h5 className={classes.title}>
-        {product} apertura {opening}
+        {product} apertura {opening} {style}
       </h5>
       <div className={classes.product}>
         <img
           className={classes.image}
           src={image}
-          alt={`Imagen de ${product}`}
+          alt={`Imagen de ${product} ${style}`}
         />
         <div className={classes.information}>
           <div className={classes.dimensions}>
@@ -54,16 +50,12 @@ const DoorItem = ({
               {width}
             </p>
             <p className={classes.data}>
-              <strong>Medida de hoja [metros]: </strong>
+              <strong>Ancho de hoja [metros]: </strong>
               {casementPayload}
             </p>
             <p className={classes.data}>
-              <strong>{fieldName}</strong>
+              <strong>Alto de hoja [metros]: </strong>
               {casement2Payload}
-            </p>
-            <p className={classes.data}>
-              <strong>Otra medida [metros]: </strong>
-              {casement3Payload}
             </p>
           </div>
 
@@ -76,6 +68,10 @@ const DoorItem = ({
               <strong>Cantidad: </strong>
               {quantity}
             </p>
+            <p className={classes.data}>
+              <strong>Vidrio DVH: </strong>
+              {glassType}
+            </p>
           </div>
         </div>
         <button onClick={deleteItem}>
@@ -85,5 +81,3 @@ const DoorItem = ({
     </div>
   );
 };
-
-export default DoorItem;
