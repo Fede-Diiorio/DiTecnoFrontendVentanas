@@ -1,6 +1,6 @@
-import classes from "../ProductForm.module.scss";
+import classes from "../../../../ProductForm.module.scss";
 
-export const FourCasement = ({
+export const ThreeCasement = ({
   formData,
   handleInputChange,
   typeSpecification,
@@ -14,6 +14,7 @@ export const FourCasement = ({
     maxWidthCasement,
     minHeightCasement,
     maxHeightCasement,
+    casementName,
   } = typeSpecification;
 
   return (
@@ -47,7 +48,7 @@ export const FourCasement = ({
       </div>
 
       <div className={classes.field}>
-        <label>Medida de hoja [metros]: </label>
+        <label>Ancho medida de hoja [metros]: </label>
         <input
           type="number"
           min={minWidthCasement}
@@ -61,28 +62,16 @@ export const FourCasement = ({
       </div>
 
       <div className={classes.field}>
-        <label>Medida de hoja 2 [metros]: </label>
-        <input
-          type="number"
-          min={minWidthCasement}
-          max={maxWidthCasement}
-          name="casement2"
-          step={0.01}
-          value={formData.casement2}
-          onChange={handleInputChange}
-          required
-        />
-      </div>
-
-      <div className={classes.field}>
-        <label>Medida de hoja 3 [metros]: </label>
+        <label>
+          {casementName ? casementName : "Alto medida de hoja [metros]:"}{" "}
+        </label>
         <input
           type="number"
           min={minHeightCasement}
           max={maxHeightCasement}
-          name="casement3"
+          name="casement2"
           step={0.01}
-          value={formData.casement3}
+          value={formData.casement2}
           onChange={handleInputChange}
           required
         />

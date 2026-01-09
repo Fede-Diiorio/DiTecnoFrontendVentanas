@@ -1,8 +1,10 @@
 // src/components/ProductForm/CasementComponent.jsx
-import OneCasement from "./OneCasement";
-import TwoCasement from "./TwoCasement";
-import ThreeCasement from "./ThreeCasement";
-import FourCasement from "./FourCasement";
+import {
+  OneCasement,
+  TwoCasement,
+  ThreeCasement,
+  FourCasement,
+} from "./components";
 
 export const CasementComponent = ({
   casementQuantity,

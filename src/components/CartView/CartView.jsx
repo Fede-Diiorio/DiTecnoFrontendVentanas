@@ -1,11 +1,8 @@
-import { useCart } from "../../context/CartContext";
-import { useLocalStorage } from "../../context/LocalStorageContext";
+import { useCart, useLocalStorage } from "@/context";
+import { useTitle } from "@/utils";
+import { Button, Selector, CartItem } from "@/components";
 import classes from "./CartView.module.scss";
-import Button from "../Button/Button";
-import Selector from "../Selector/Selector";
-import CartItem from "../CartItem/CartItem";
 import { toast } from "react-toastify";
-import { useTitle } from "../../utils/useTitle";
 
 export const CartView = () => {
   const { cart, clearCart, totalQuantity } = useCart();

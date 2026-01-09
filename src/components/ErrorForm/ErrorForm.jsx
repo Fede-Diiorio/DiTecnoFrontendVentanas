@@ -1,7 +1,7 @@
 import { useState } from "react";
 import classes from "./ErrorForm.module.scss";
-import Selector from "../Selector/Selector";
-import { useReportError } from "../../utils/reportError";
+import { Selector } from "@/components";
+import { useReportError } from "@/utils";
 
 export const ErrorForm = () => {
   const [errorMessage, setErrorMessage] = useState("");

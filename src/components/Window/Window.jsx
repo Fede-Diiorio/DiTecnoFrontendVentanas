@@ -1,9 +1,7 @@
 import { Route, Routes, useLocation } from "react-router-dom";
-import WindowOpening from "./WindowOpening/WindowOpening";
-import WindowStyle from "./WindowStyle/WindowStyle";
-import WindowType from "./WindowType/WindowType";
-import ProductForm from "../ProductForm/ProductForm";
-import { useTitle } from "../../utils/useTitle";
+import { WindowOpening, WindowStyle, WindowType } from "./components";
+import { ProductForm } from "@/components";
+import { useTitle } from "@/utils";
 
 export const Window = () => {
   const location = useLocation();

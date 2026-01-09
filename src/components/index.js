@@ -12,5 +12,6 @@ export * from "./Footer/Footer";
 export * from "./Header/Header";
 export * from "./Hero/Hero";
 export * from "./Product/Product";
+export * from "./ProductForm/ProductForm";
 export * from "./Selector/Selector";
 export * from "./Window/Window";

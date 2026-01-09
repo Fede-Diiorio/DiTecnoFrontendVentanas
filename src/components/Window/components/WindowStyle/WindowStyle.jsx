@@ -1,9 +1,6 @@
-import Selector from "../../Selector/Selector";
-import { getWindowsStyle } from "../../../utils/getWindows";
 import { useParams } from "react-router-dom";
-import { useTitle } from "../../../utils/useTitle";
-import { useFetchData } from "../../../utils/useFetchData";
-import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
+import { getWindowsStyle, useTitle, useFetchData } from "@/utils";
+import { Selector, DisplayWithImage } from "@/components";
 
 export const WindowStyle = () => {
   const { opening } = useParams();

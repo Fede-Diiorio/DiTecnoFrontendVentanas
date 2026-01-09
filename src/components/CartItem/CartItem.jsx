@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { getDoorModel, getWindowSpecification } from "@/utils";
 import { DoorItem, WindowItem } from "./components";
-import classes from "./Cartitem.module.scss";
 
 export const CartItem = ({
   product,

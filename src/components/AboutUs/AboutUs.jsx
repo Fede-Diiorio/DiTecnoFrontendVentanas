@@ -1,4 +1,4 @@
-import Selector from "../Selector/Selector";
+import { Selector } from "@/components";
 import image from "../../assets/home.webp";
 import classes from "./AboutUs.module.scss";
 

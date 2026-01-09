@@ -1,8 +1,5 @@
-import Selector from "../../Selector/Selector";
-import { getWindows } from "../../../utils/getWindows";
-import Button from "../../Button/Button";
-import { useTitle } from "../../../utils/useTitle";
-import { useFetchData } from "../../../utils/useFetchData";
+import { Selector, Button } from "@/components";
+import { getWindows, useTitle, useFetchData } from "@/utils";
 
 export const WindowOpening = () => {
   const { data: openings, loading } = useFetchData(getWindows, []);

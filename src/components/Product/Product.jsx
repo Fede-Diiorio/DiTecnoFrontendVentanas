@@ -1,6 +1,5 @@
-import Button from "../Button/Button";
-import Selector from "../Selector/Selector";
-import { useTitle } from "../../utils/useTitle";
+import { Selector, Button } from "@/components";
+import { useTitle } from "@/utils";
 import { useLocation } from "react-router-dom";
 
 export const Product = () => {

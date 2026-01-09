@@ -1,11 +1,8 @@
 import { Route, Routes } from "react-router-dom";
-import DoorOpening from "./DoorOpening/DoorOpening";
-import DoorSyle from "./DoorStyle/DoorStyle";
-import DoorType from "./DoorType/DoorType";
-import DoorDesign from "./DoorDesign/DoorDesign";
-import ProductForm from "../ProductForm/ProductForm";
-import { useTitle } from "../../utils/useTitle";
+import { DoorDesign, DoorOpening, DoorStyle, DoorType } from "./components";
+import { ProductForm } from "@/components";
 import { useLocation } from "react-router-dom";
+import { useTitle } from "@/utils";
 
 export const Door = () => {
   const location = useLocation();
@@ -17,7 +14,7 @@ export const Door = () => {
       <div>
         <Routes>
           <Route path="/" element={<DoorOpening />} />
-          <Route path="/:opening" element={<DoorSyle />} />
+          <Route path="/:opening" element={<DoorStyle />} />
           <Route path="/:opening/:style/" element={<DoorType />} />
           <Route path="/:opening/:style/:type" element={<DoorDesign />} />
           <Route

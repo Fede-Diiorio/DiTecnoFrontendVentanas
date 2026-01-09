@@ -1,9 +1,6 @@
-import Selector from "../../Selector/Selector";
-import { getDoorsType } from "../../../utils/getDoors";
 import { useParams } from "react-router-dom";
-import { useTitle } from "../../../utils/useTitle";
-import DisplayWithImage from "../../DisplayWithImage/DisplayWithImage";
-import { useFetchData } from "../../../utils/useFetchData";
+import { Selector, DisplayWithImage } from "@/components";
+import { getDoorsType, useTitle, useFetchData } from "@/utils";
 
 export const DoorType = () => {
   const { opening, style } = useParams();

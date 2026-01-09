@@ -1,6 +1,6 @@
 import classes from "./ErrorView.module.scss";
 import { FaFaceDizzy } from "react-icons/fa6";
-import Selector from "../Selector/Selector";
+import { Selector } from "@/components";
 
 export const ErrorView = () => {
   return (

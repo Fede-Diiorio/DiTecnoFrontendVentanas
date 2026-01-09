@@ -1,7 +1,5 @@
-import Selector from "../../Selector/Selector";
-import { getDoors } from "../../../utils/getDoors";
-import Button from "../../Button/Button";
-import { useFetchData } from "../../../utils/useFetchData";
+import { Selector, Button } from "@/components";
+import { getDoors, useFetchData } from "@/utils";
 
 export const DoorOpening = () => {
   const { data: openings, loading } = useFetchData(getDoors, []);

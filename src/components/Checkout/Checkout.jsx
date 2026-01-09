@@ -1,8 +1,7 @@
-import Selector from "../Selector/Selector";
 import classes from "./Checkout.module.scss";
 import { useState } from "react";
-import { useGenerateOrder } from "../../utils/generateOrder";
-import { useTitle } from "../../utils/useTitle";
+import { useGenerateOrder, useTitle } from "@/utils";
+import { Selector } from "@/components";
 
 export const Checkout = () => {
   const generateOrder = useGenerateOrder();

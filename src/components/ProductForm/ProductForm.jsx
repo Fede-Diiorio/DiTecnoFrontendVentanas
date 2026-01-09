@@ -1,20 +1,18 @@
 import classes from "./ProductForm.module.scss";
 import { useEffect, useState } from "react";
-import { getColors } from "../../utils/getColors";
-import { getWindowSpecification } from "../../utils/getWindows";
-import { getDoorModel } from "../../utils/getDoors";
 import { useParams, useNavigate } from "react-router-dom";
-import Selector from "../Selector/Selector";
-import { useCart } from "../../context/CartContext";
 import {
+  getColors,
+  getWindowSpecification,
+  getDoorModel,
   handleInputChange,
   initializeFormData,
   handleSubmit,
-} from "../../utils/useFormFunctions";
-import ColorSelector from "./ColorSelector/ColorSelector";
-import GlassOptions from "./GlassOptions/GlassOptions";
-import CasementComponent from "./FieldsType/CasementComponent";
-import { useTitle } from "../../utils/useTitle";
+  useTitle,
+} from "@/utils";
+import { Selector } from "@/components";
+import { useCart } from "@/context";
+import { ColorSelector, GlassOptions, CasementComponent } from "./components";
 
 export const ProductForm = () => {
   const navigate = useNavigate();

@@ -1,5 +1,5 @@
 import classes from "./Footer.module.scss";
-import ditecnoLogo from "../../assets/ditecnoLogoCompleto.png";
+import ditecnoLogo from "@/assets/ditecnoLogoCompleto.png";
 import { Link } from "react-router-dom";
 import { FaSquareFacebook, FaLocationDot, FaLinkedin } from "react-icons/fa6";
 

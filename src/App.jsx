@@ -1,22 +1,23 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { CartProvider } from "./context/CartContext";
-import { LocalStorageProvider } from "./context/LocalStorageContext";
-import Header from "./components/Header/Header";
-import Footer from "./components/Footer/Footer";
-import Product from "./components/Product/Product";
-import ScrollToTop from "./utils/ScrollToTop";
-import Door from "./components/Door/Door";
-import Window from "./components/Window/Window";
-import CartView from "./components/CartView/CartView";
-import Checkout from "./components/Checkout/Checkout";
-import ProductForm from "./components/ProductForm/ProductForm";
+import { CartProvider, LocalStorageProvider } from "@/context";
+import { ScrollToTop } from "@/utils";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import ErrorView from "./components/ErrorView/ErrorView";
-import ErrorForm from "./components/ErrorForm/ErrorForm";
-import Hero from "./components/Hero/Hero";
-import { AboutUs } from "@/components";
+import {
+  AboutUs,
+  Header,
+  Footer,
+  Product,
+  Door,
+  Window,
+  CartView,
+  Checkout,
+  ProductForm,
+  ErrorView,
+  ErrorForm,
+  Hero,
+} from "@/components";
 
 function App() {
   console.log("Proyecto cargado");

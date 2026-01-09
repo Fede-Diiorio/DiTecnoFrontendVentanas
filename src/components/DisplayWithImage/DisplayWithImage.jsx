@@ -1,6 +1,6 @@
-import Selector from "../Selector/Selector";
 import classes from "./DisplayWithImage.module.scss";
 import { Link } from "react-router-dom";
+import { Selector } from "@/components";
 
 export const DisplayWithImage = ({ title, description, data }) => {
   return (

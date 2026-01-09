@@ -1,7 +1,7 @@
 import classes from "./CartWidget.module.scss";
 import { Link } from "react-router-dom";
 import { FaCartShopping } from "react-icons/fa6";
-import { useCart } from "../../context/CartContext";
+import { useCart } from "@/context";
 
 export const CartWidget = () => {
   const { totalQuantity } = useCart();
