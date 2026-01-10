@@ -5,7 +5,6 @@ import { ScrollToTop } from "@/utils";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import {
-  AboutUs,
   Header,
   Footer,
   Product,
@@ -36,7 +35,6 @@ function App() {
               <Route path="/ventana/*" element={<Window />} />
               <Route path="/cart" element={<CartView />} />
               <Route path="/checkout" element={<Checkout />} />
-              <Route path="/nosotros" element={<AboutUs />} />
               <Route path="/form" element={<ProductForm />} />
               <Route path="/reportar" element={<ErrorForm />} />
               <Route path="/error" element={<ErrorView />} />

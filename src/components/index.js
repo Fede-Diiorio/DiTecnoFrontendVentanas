@@ -1,4 +1,3 @@
-export * from "./AboutUs/AboutUs";
 export * from "./Button/Button";
 export * from "./CartView/CartView";
 export * from "./Header/components/CartWidget/CartWidget";
