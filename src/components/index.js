@@ -2,7 +2,6 @@ export * from "./Button/Button";
 export * from "./CartView/CartView";
 export * from "./Checkout/Checkout";
 export * from "./Door/Door";
-export * from "./ErrorForm/ErrorForm";
 export * from "./ErrorView/ErrorView";
 export * from "./Footer/Footer";
 export * from "./Header/Header";

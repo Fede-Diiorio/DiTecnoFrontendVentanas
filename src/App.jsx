@@ -14,7 +14,6 @@ import {
   Checkout,
   ProductForm,
   ErrorView,
-  ErrorForm,
   Hero,
 } from "@/components";
 
@@ -36,7 +35,6 @@ function App() {
               <Route path="/cart" element={<CartView />} />
               <Route path="/checkout" element={<Checkout />} />
               <Route path="/form" element={<ProductForm />} />
-              <Route path="/reportar" element={<ErrorForm />} />
               <Route path="/error" element={<ErrorView />} />
               <Route path="*" element={<ErrorView />} />
             </Routes>

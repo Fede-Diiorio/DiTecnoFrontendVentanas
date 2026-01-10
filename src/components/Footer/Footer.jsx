@@ -18,20 +18,6 @@ export const Footer = () => {
             </Link>
 
             <div className={classes.infoColumn}>
-              <h4>Ayuda</h4>
-              <ul>
-                <li>
-                  <Link className={classes.infoLi}>Compras</Link>
-                </li>
-                <li>
-                  <Link className={classes.infoLi} to={"/reportar"}>
-                    Reportar Errores
-                  </Link>
-                </li>
-              </ul>
-            </div>
-
-            <div className={classes.infoColumn}>
               <h4>Contactanos</h4>
               <ul className={classes.icons}>
                 <li>
