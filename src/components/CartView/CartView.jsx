@@ -1,5 +1,5 @@
 import { useCart, useLocalStorage } from "@/context";
-import { useTitle } from "@/utils";
+import { useTitle } from "@/hooks";
 import { Button, Selector } from "@/components";
 import { CartItem } from "./components";
 import classes from "./CartView.module.scss";

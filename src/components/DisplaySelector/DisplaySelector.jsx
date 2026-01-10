@@ -1,7 +1,7 @@
 // components/DisplaySelector.jsx
 import { Selector } from "@/components";
 import { DisplayWithImage } from "./components";
-import { useFetchData } from "@/utils";
+import { useFetchData } from "@/hooks";
 
 export const DisplaySelector = ({
   fetcher,

@@ -1,6 +1,7 @@
 import { useParams } from "react-router-dom";
 import { DisplaySelector } from "@/components";
-import { getWindowsTypes, useTitle } from "@/utils";
+import { getWindowsTypes } from "@/services";
+import { useTitle } from "@/hooks";
 
 export const WindowType = () => {
   const { opening, style } = useParams();

@@ -1,6 +1,7 @@
 import { OptionSelector } from "@/components";
-import { useTitle, getProductOptions } from "@/utils";
 import { useLocation } from "react-router-dom";
+import { useTitle } from "@/hooks";
+import { getProductOptions } from "@/utils";
 
 export const Product = () => {
   const location = useLocation();

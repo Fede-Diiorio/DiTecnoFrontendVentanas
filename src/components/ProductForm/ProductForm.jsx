@@ -1,15 +1,9 @@
 import classes from "./ProductForm.module.scss";
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
-import {
-  getColors,
-  getWindowSpecification,
-  getDoorModel,
-  handleInputChange,
-  initializeFormData,
-  handleSubmit,
-  useTitle,
-} from "@/utils";
+import { handleInputChange, initializeFormData, handleSubmit } from "@/utils";
+import { useTitle } from "@/hooks";
+import { getColors, getWindowSpecification, getDoorModel } from "@/services";
 import { Selector } from "@/components";
 import { useCart } from "@/context";
 import { ColorSelector, GlassOptions, CasementComponent } from "./components";

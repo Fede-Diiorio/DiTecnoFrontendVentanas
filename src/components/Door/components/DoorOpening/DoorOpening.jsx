@@ -1,5 +1,5 @@
 import { OptionSelector } from "@/components";
-import { getDoors } from "@/utils";
+import { getDoors } from "@/services";
 
 export const DoorOpening = () => {
   return (

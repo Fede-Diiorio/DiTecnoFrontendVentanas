@@ -1,6 +1,6 @@
 // components/OptionSelector.tsx
 import { Selector, Button } from "@/components";
-import { useFetchData } from "@/utils";
+import { useFetchData } from "@/hooks";
 
 export const OptionSelector = ({
   fetcher,

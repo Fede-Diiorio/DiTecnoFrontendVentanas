@@ -1,6 +1,7 @@
 import { OptionSelector } from "@/components";
-import { getWindows, useTitle } from "@/utils";
 import { useParams } from "react-router-dom";
+import { useTitle } from "@/hooks";
+import { getWindows } from "@/services";
 
 export const WindowOpening = () => {
   const { opening } = useParams();

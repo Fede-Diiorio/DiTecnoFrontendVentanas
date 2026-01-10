@@ -2,7 +2,7 @@ import { Route, Routes } from "react-router-dom";
 import { DoorDesign, DoorOpening, DoorStyle, DoorType } from "./components";
 import { ProductForm } from "@/components";
 import { useLocation } from "react-router-dom";
-import { useTitle } from "@/utils";
+import { useTitle } from "@/hooks";
 
 export const Door = () => {
   const location = useLocation();

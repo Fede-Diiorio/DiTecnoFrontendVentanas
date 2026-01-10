@@ -1,7 +1,7 @@
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { CartProvider, LocalStorageProvider } from "@/context";
-import { ScrollToTop } from "@/utils";
+import { ScrollToTop } from "@/components";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import {

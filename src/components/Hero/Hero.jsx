@@ -1,7 +1,7 @@
 import classes from "./Hero.module.scss";
 import logo from "@/assets/ditecnoLogoCompleto.png";
 import { Button } from "@/components";
-import { useTitle } from "@/utils";
+import { useTitle } from "@/hooks";
 
 export const Hero = () => {
   useTitle();
