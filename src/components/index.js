@@ -15,3 +15,4 @@ export * from "./ProductForm/ProductForm";
 export * from "./Selector/Selector";
 export * from "./Window/Window";
 export * from "./OptionSelector/OptionSelector";
+export * from "./DisplaySelector/DisplaySelector";
