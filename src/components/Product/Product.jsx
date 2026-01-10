@@ -1,5 +1,5 @@
-import { Selector, Button } from "@/components";
-import { useTitle } from "@/utils";
+import { OptionSelector } from "@/components";
+import { useTitle, getProductOptions } from "@/utils";
 import { useLocation } from "react-router-dom";
 
 export const Product = () => {
@@ -9,16 +9,12 @@ export const Product = () => {
   useTitle(condition, "DiTecno | Selección de producto");
 
   return (
-    <Selector
-      title={"Eligí una opción"}
+    <OptionSelector
       description={
         "Seleccioná la opción que necesites para poder comenzar a cargar tu pedido."
       }
-    >
-      <div className="optionButtonflex">
-        <Button to={"/puerta"}>Puerta</Button>
-        <Button to={"/ventana"}>Ventana</Button>
-      </div>
-    </Selector>
+      fetcher={getProductOptions}
+      title={"Eligí una opción"}
+    />
   );
 };

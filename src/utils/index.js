@@ -7,3 +7,4 @@ export * from "./reportError";
 export * from "./useFetchData";
 export * from "./useFormFunctions";
 export * from "./useTitle";
+export * from "./getProductOptions";
