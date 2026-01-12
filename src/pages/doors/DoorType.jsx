@@ -1,19 +1,14 @@
-import { useParams } from "react-router-dom";
 import { DisplaySelector } from "@/components";
 import { getDoorsType } from "@/services";
-import { useTitle } from "@/hooks";
+import { SelectionPage } from "@/pages/shared";
 
-export const DoorType = () => {
-  const { opening, style } = useParams();
-
-  useTitle(style, `DiTecno | Tipos de puerta ${style}`);
-
-  return (
-    <DisplaySelector
-      fetcher={getDoorsType}
-      fetchArgs={[opening, style]}
-      title="Estilo de la puerta"
-      description="Elegí una de las variantes disponibles en nuestro catálogo."
-    />
-  );
-};
+export const DoorType = () => (
+  <SelectionPage
+    SelectorComponent={DisplaySelector}
+    title="Estilo de la puerta"
+    description="Elegí una de las variantes disponibles en nuestro catálogo."
+    fetcher={getDoorsType}
+    getFetchArgs={({ opening, style }) => [opening, style]}
+    getTitleArgs={({ style }) => style}
+  />
+);

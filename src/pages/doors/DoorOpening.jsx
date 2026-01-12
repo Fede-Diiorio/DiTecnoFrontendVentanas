@@ -1,9 +1,11 @@
 import { OptionSelector } from "@/components";
 import { getDoors } from "@/services";
+import { SelectionPage } from "@/pages/shared";
 
 export const DoorOpening = () => {
   return (
-    <OptionSelector
+    <SelectionPage
+      SelectorComponent={OptionSelector}
       description={
         "Seleccioná la dirección de apertura para su puerta entre las opciones disponibles."
       }

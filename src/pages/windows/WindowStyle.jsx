@@ -1,19 +1,16 @@
-import { useParams } from "react-router-dom";
 import { DisplaySelector } from "@/components";
 import { getWindowsStyle } from "@/services";
-import { useTitle } from "@/hooks";
+import { SelectionPage } from "@/pages/shared";
 
 export const WindowStyle = () => {
-  const { opening } = useParams();
-
-  useTitle(opening, `DiTecno | Ventana apertura ${opening}`);
-
   return (
-    <DisplaySelector
+    <SelectionPage
+      SelectorComponent={DisplaySelector}
+      description={"Seleccioná el tipo de ventana que más te guste."}
       fetcher={getWindowsStyle}
-      fetchArgs={[opening]}
-      title="Tipo de ventana"
-      description="Seleccioná el tipo de ventana que más te guste."
+      getFetchArgs={({ opening }) => [opening]}
+      getTitleArgs={({ opening }) => [opening]}
+      title={"Tipo de ventana"}
     />
   );
 };

@@ -1,21 +1,18 @@
-import { useParams } from "react-router-dom"; // Importa useNavigate
 import { OptionSelector } from "@/components";
 import { getDoorsStyle } from "@/services";
-import { useTitle } from "@/hooks";
+import { SelectionPage } from "@/pages/shared";
 
 export const DoorStyle = () => {
-  const { opening } = useParams();
-
-  useTitle(opening, `DiTecno | Puertas apertura ${opening}`);
-
   return (
-    <OptionSelector
+    <SelectionPage
+      SelectorComponent={OptionSelector}
       description={
         "Seleccioná la cantidad de hojas requerida en su apertura. Tené en cuenta que el ancho máximo de cada puerta es de 1.5 metros."
       }
       fetcher={getDoorsStyle}
+      getFetchArgs={({ opening }) => [opening]}
+      getTitleArgs={({ opening }) => opening}
       title={"Cantidad de hojas"}
-      fetchArgs={[opening]}
     />
   );
 };

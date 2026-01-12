@@ -1,18 +1,16 @@
 import { OptionSelector } from "@/components";
-import { useParams } from "react-router-dom";
-import { useTitle } from "@/hooks";
 import { getWindows } from "@/services";
+import { SelectionPage } from "@/pages/shared";
 
 export const WindowOpening = () => {
-  const { opening } = useParams();
-  useTitle(opening, `DiTecno | Ventanas`, opening);
-
   return (
-    <OptionSelector
+    <SelectionPage
+      SelectorComponent={OptionSelector}
+      title={"Dirección de apertura"}
       description={"Seleccioná la dirección de apertura para tu ventana."}
       fetcher={getWindows}
-      title={"Dirección de apertura"}
-      fetchArgs={[opening]}
+      getFetchArgs={({ opening }) => [opening]}
+      getTitleArgs={({ opening }) => opening}
     />
   );
 };
