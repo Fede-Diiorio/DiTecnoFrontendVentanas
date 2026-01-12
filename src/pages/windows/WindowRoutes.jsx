@@ -3,7 +3,7 @@ import { WindowOpening, WindowStyle, WindowType } from "@/pages/windows";
 import { ProductForm } from "@/components";
 import { useTitle } from "@/hooks";
 
-export const Window = () => {
+export const WindowRoutes = () => {
   const location = useLocation();
   const condition = location.pathname.includes("/ventana");
 
