@@ -1,7 +1,7 @@
 import { useParams } from "react-router-dom";
 import { DisplaySelector } from "@/components";
 import { getDoorsDesigns } from "@/services";
-import { useTitle } from "@/hooks";
+import { useTitle, useFetchData } from "@/hooks";
 
 export const DoorDesign = () => {
   const { opening, style, type } = useParams();

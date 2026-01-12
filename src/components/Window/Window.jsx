@@ -1,5 +1,5 @@
 import { Route, Routes, useLocation } from "react-router-dom";
-import { WindowOpening, WindowStyle, WindowType } from "./components";
+import { WindowOpening, WindowStyle, WindowType } from "@/pages/windows";
 import { ProductForm } from "@/components";
 import { useTitle } from "@/hooks";
 
