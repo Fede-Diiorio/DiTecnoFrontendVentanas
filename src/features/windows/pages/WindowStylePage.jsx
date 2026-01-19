@@ -1,10 +1,9 @@
-import { DisplaySelector } from "@/components";
+import { DisplaySelector, SelectionComponent } from "@/components";
 import { getWindowsStyle } from "@/services";
-import { SelectionPage } from "@/pages/shared";
 
-export const WindowStyle = () => {
+export const WindowStylePage = () => {
   return (
-    <SelectionPage
+    <SelectionComponent
       SelectorComponent={DisplaySelector}
       description={"Seleccioná el tipo de ventana que más te guste."}
       fetcher={getWindowsStyle}

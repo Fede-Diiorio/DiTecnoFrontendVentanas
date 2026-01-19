@@ -2,7 +2,12 @@ import { Route, Routes } from "react-router-dom";
 import { ProductForm } from "@/components";
 import { useLocation } from "react-router-dom";
 import { useTitle } from "@/hooks";
-import { DoorDesign, DoorOpening, DoorStyle, DoorType } from "@/pages/doors";
+import {
+  DoorDesignPage,
+  DoorOpeningPage,
+  DoorStylePage,
+  DoorTypePage,
+} from "@/features/doors";
 
 export const DoorRoutes = () => {
   const location = useLocation();
@@ -11,10 +16,10 @@ export const DoorRoutes = () => {
 
   return (
     <Routes>
-      <Route path="/" element={<DoorOpening />} />
-      <Route path="/:opening" element={<DoorStyle />} />
-      <Route path="/:opening/:style/" element={<DoorType />} />
-      <Route path="/:opening/:style/:type" element={<DoorDesign />} />
+      <Route path="/" element={<DoorOpeningPage />} />
+      <Route path="/:opening" element={<DoorStylePage />} />
+      <Route path="/:opening/:style/" element={<DoorTypePage />} />
+      <Route path="/:opening/:style/:type" element={<DoorDesignPage />} />
       <Route path="/:opening/:style/:type/:design" element={<ProductForm />} />
     </Routes>
   );

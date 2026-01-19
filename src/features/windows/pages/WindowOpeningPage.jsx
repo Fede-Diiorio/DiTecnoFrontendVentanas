@@ -1,10 +1,9 @@
-import { OptionSelector } from "@/components";
+import { OptionSelector, SelectionComponent } from "@/components";
 import { getWindows } from "@/services";
-import { SelectionPage } from "@/pages/shared";
 
-export const WindowOpening = () => {
+export const WindowOpeningPage = () => {
   return (
-    <SelectionPage
+    <SelectionComponent
       SelectorComponent={OptionSelector}
       title={"Dirección de apertura"}
       description={"Seleccioná la dirección de apertura para tu ventana."}

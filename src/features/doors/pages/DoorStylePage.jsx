@@ -1,10 +1,9 @@
-import { OptionSelector } from "@/components";
+import { OptionSelector, SelectionComponent } from "@/components";
 import { getDoorsStyle } from "@/services";
-import { SelectionPage } from "@/pages/shared";
 
-export const DoorStyle = () => {
+export const DoorStylePage = () => {
   return (
-    <SelectionPage
+    <SelectionComponent
       SelectorComponent={OptionSelector}
       description={
         "Seleccioná la cantidad de hojas requerida en su apertura. Tené en cuenta que el ancho máximo de cada puerta es de 1.5 metros."

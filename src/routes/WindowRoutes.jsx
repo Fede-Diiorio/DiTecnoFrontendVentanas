@@ -1,7 +1,11 @@
 import { Route, Routes, useLocation } from "react-router-dom";
-import { WindowOpening, WindowStyle, WindowType } from "@/pages/windows";
 import { ProductForm } from "@/components";
 import { useTitle } from "@/hooks";
+import {
+  WindowOpeningPage,
+  WindowStylePage,
+  WindowTypePage,
+} from "@/features/windows";
 
 export const WindowRoutes = () => {
   const location = useLocation();
@@ -12,9 +16,9 @@ export const WindowRoutes = () => {
   return (
     <section>
       <Routes>
-        <Route path="/" element={<WindowOpening />} />
-        <Route path="/:opening" element={<WindowStyle />} />
-        <Route path="/:opening/:style" element={<WindowType />} />
+        <Route path="/" element={<WindowOpeningPage />} />
+        <Route path="/:opening" element={<WindowStylePage />} />
+        <Route path="/:opening/:style" element={<WindowTypePage />} />
         <Route path="/:opening/:style/:type/" element={<ProductForm />} />
       </Routes>
     </section>

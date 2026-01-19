@@ -1,10 +1,9 @@
-import { DisplaySelector } from "@/components";
 import { getDoorsDesigns } from "@/services";
-import { SelectionPage } from "@/pages/shared";
+import { DisplaySelector, SelectionComponent } from "@/components";
 
-export const DoorDesign = () => {
+export const DoorDesignPage = () => {
   return (
-    <SelectionPage
+    <SelectionComponent
       SelectorComponent={DisplaySelector}
       description={
         "Elegí cual es el diseño que te gustaría aplicar en tu puerta."

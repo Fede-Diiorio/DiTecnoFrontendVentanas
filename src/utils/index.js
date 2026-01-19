@@ -1,2 +1,2 @@
-export * from "./useFormFunctions";
+export * from "./formFunctions";
 export * from "./getProductOptions";

@@ -5,15 +5,8 @@ import { ScrollToTop } from "@/components";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import { Header, Footer } from "@/components";
-import {
-  DoorRoutes,
-  WindowRoutes,
-  ProductRoutes,
-  CartPage,
-  CheckoutPage,
-  ErrorPage,
-  HeroPage,
-} from "@/pages";
+import { CartPage, CheckoutPage, ErrorPage, HeroPage } from "@/pages";
+import { DoorRoutes, ProductRoutes, WindowRoutes } from "@/routes";
 
 function App() {
   console.log("Proyecto cargado");

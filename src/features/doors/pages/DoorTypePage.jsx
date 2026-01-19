@@ -1,9 +1,8 @@
-import { DisplaySelector } from "@/components";
+import { DisplaySelector, SelectionComponent } from "@/components";
 import { getDoorsType } from "@/services";
-import { SelectionPage } from "@/pages/shared";
 
-export const DoorType = () => (
-  <SelectionPage
+export const DoorTypePage = () => (
+  <SelectionComponent
     SelectorComponent={DisplaySelector}
     title="Estilo de la puerta"
     description="Elegí una de las variantes disponibles en nuestro catálogo."

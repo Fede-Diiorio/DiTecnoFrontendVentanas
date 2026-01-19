@@ -1,7 +1,7 @@
 import { useParams, useLocation } from "react-router-dom";
 import { useTitle } from "@/hooks";
 
-export const SelectionPage = ({
+export const SelectionComponent = ({
   SelectorComponent,
   title,
   description,
