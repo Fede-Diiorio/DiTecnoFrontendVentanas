@@ -1,109 +1,62 @@
 .form {
-    padding: 2rem;
+  padding: 2rem;
+  border: 2px solid $lightPrimaryColor;
+  margin: 2rem auto;
+  width: 75%;
+  border-radius: 1rem;
+  box-shadow: 8px 15px 20px 0px $black;
+  background-color: $white;
+
+  .formContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-bottom: 1rem;
+
+    .image {
+      height: 20rem;
+      margin: 0 auto;
+    }
+  }
+
+  .submit {
+    font-family: $secondaryFont;
+    color: $white;
+    background-color: $primaryColor;
+    padding: 0.25rem 1.5rem;
+    font-size: 1.3rem;
     border: 2px solid $lightPrimaryColor;
-    margin: 2rem auto;
-    width: 75%;
-    border-radius: 1rem;
-    box-shadow: 8px 15px 20px 0px $black;
-    background-color: $white;
+    border-radius: 0.25rem;
+    min-width: 7rem;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
 
-    .formContainer {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        margin-bottom: 1rem;
-
-        .image {
-            height: 20rem;
-            margin: 0 auto;
-        }
+    &:hover {
+      background-color: $primaryColor;
+      color: $secondaryColor;
+      border: 2px solid $secondaryColor;
+      cursor: pointer;
+      scale: 1.1;
     }
-
-    .fields {
-        display: flex;
-        justify-content: space-between;
-        flex-direction: column;
-        align-items: stretch;
-
-        .field {
-            display: flex;
-            justify-content: flex-start;
-            font-size: 1.4rem;
-            align-items: center;
-
-            label {
-                font-weight: bold;
-                font-size: 1rem;
-                width: 50%;
-            }
-
-            input {
-                width: 50%;
-                border-radius: 1rem;
-                border: 1px solid $primaryColor;
-                padding: .6rem;
-
-                &::placeholder {
-                    padding-left: .5rem;
-                }
-            }
-        }
-    }
-
-    .submit {
-        font-family: $secondaryFont;
-        color: $white;
-        background-color: $primaryColor;
-        padding: .25rem 1.5rem;
-        font-size: 1.3rem;
-        border: 2px solid $lightPrimaryColor;
-        border-radius: .25rem;
-        min-width: 7rem;
-        text-decoration: none;
-        transition: all .3s ease-in-out;
-
-        &:hover {
-            background-color: $primaryColor;
-            color: $secondaryColor;
-            border: 2px solid $secondaryColor;
-            cursor: pointer;
-            scale: 1.1;
-        }
-    }
+  }
 }
 
 @media (max-width: 1400px) {
-    .form {
-        .formContainer {
-            display: flex;
-            flex-direction: column;
-        }
-
-        .fields {
-            margin-top: 2rem;
-
-            .field {
-                padding: 0;
-                margin-bottom: 1rem;
-                flex-direction: column;
-                align-items: flex-start;
-
-                input {
-                    width: 100%;
-                    padding: .6rem 0 .6rem .6rem;
-                }
-            }
-        }
+  .form {
+    .formContainer {
+      display: flex;
+      flex-direction: column;
     }
+  }
 }
 
-@media(max-width: 992px) {
-    .form {
-        width: 80%;
+@media (max-width: 992px) {
+  .form {
+    width: 80%;
 
-        .formContainer {
-            .image {
-                height: 10rem;
-            }
-        }
+    .formContainer {
+      .image {
+        height: 10rem;
+      }
     }
+  }
 }

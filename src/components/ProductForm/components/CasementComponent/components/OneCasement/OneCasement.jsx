@@ -1,4 +1,4 @@
-import classes from "../../../../ProductForm.module.scss";
+import classes from "../CasementStyles.module.scss";
 
 export const OneCasement = ({
   formData,
