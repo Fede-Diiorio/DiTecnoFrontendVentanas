@@ -2,9 +2,11 @@ import classes from "./Hero.module.scss";
 import logo from "@/assets/ditecnoLogoCompleto.png";
 import { Button } from "@/components";
 import { useTitle } from "@/hooks";
+import { useNavigate } from "react-router-dom";
 
 export const Hero = () => {
   useTitle();
+  const navigate = useNavigate();
 
   return (
     <section className={classes.heroImage}>
@@ -18,7 +20,10 @@ export const Hero = () => {
             </div>
             <div className={`container ${classes.steps}`}>
               <h4>Eligí la puerta y ventana que necesitás en pocos pasos</h4>
-              <Button to={"/producto"}>Comenzar</Button>
+              <Button
+                label={"Comenzar"}
+                parentMethod={() => navigate("/producto")}
+              />
             </div>
           </div>
         </div>

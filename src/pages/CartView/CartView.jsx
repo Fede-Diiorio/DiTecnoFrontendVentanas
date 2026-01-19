@@ -4,10 +4,12 @@ import { Button, Selector } from "@/components";
 import { CartItem } from "./components";
 import classes from "./CartView.module.scss";
 import { toast } from "react-toastify";
+import { useNavigate } from "react-router-dom";
 
 export const CartView = () => {
   const { cart, clearCart, totalQuantity } = useCart();
   const { clearCartFromLocalStorage } = useLocalStorage();
+  const navigate = useNavigate();
   const successNotify = () => toast.success("Su carrito se ha vaciado.");
 
   useTitle(cart, "DiTecno | Carrito", [cart]);
@@ -22,7 +24,10 @@ export const CartView = () => {
     return (
       <Selector title={"No tiene productos agregados"}>
         <div className={classes.nav}>
-          <Button to={"/producto"}>Agregar un producto</Button>
+          <Button
+            label={"Agregar un producto"}
+            parentMethod={() => navigate("/producto")}
+          />
         </div>
       </Selector>
     );
@@ -36,8 +41,11 @@ export const CartView = () => {
         ))}
       </div>
       <div className={classes.nav}>
-        <Button onClick={handlerClearCart}>Vaciar carrito</Button>
-        <Button to={"/checkout"}>Finalizar pedido</Button>
+        <Button label={"Vaciar carrito"} parentMethod={handlerClearCart} />
+        <Button
+          label={"Finalizar pedido"}
+          parentMethod={() => navigate("/checkout")}
+        />
       </div>
     </Selector>
   );
