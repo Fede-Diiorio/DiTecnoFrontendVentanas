@@ -1,7 +1,6 @@
 export * from "./Button/Button";
 export * from "./Footer/Footer";
 export * from "./Header/Header";
-export * from "./Product/Product";
 export * from "./ProductForm/ProductForm";
 export * from "./ScrollToTop/ScrollToTop";
 export * from "./SelectionComponent/components";
